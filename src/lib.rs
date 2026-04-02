@@ -1,5 +1,5 @@
 pub fn get_version() -> String {
-    "1.1.0".to_string()
+    "1.1.1".to_string()
 }
 
 pub fn get_name() -> String {
@@ -8,5 +8,5 @@ pub fn get_name() -> String {
 
 #[unsafe(no_mangle)]
 pub extern "C" fn print_full_name() {
-    println!("{}:{}", get_name(), get_version());
+    println!("{},{}", get_name(), get_version());
 }
